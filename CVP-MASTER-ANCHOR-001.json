@@ -1,10 +1,11 @@
 {
-  "$schema": "https://cvp.commons-vector.org/schemas/v0.3/territory-anchor-complete.json",
+  "$schema": "https://github.com/automagicknight/Commons-vector-v1/blob/main/CVP-MASTER-ANCHOR-001.json"https://yellow-managerial-leopon-627.mypinata.cloud/ipfs/bafkreicwtpvd3fp6zw3ognbltvza3ho6tv4lihemlvy3lr36k2bgshfwmi?pinataGatewayToken=aPRfmYgBiCRC9R_dnBQEuW87DpgfdB3TTK3xXspgWOh0YIFyI7MFbb9xS0SSn2gN,
   "cvp": {
     "protocol": "Commons Vector Protocol",
     "version": "0.3",
     "instrumentType": "sovereign_territory_and_legal_anchor",
-    "instrumentId": "CVP-MASTER-ANCHOR-001",
+    "instrumentId": "CVP-MASTER-ANCHOR-001","uuid": "01a1992d-25eb-78d9-a5d5-a4f80a4a9b58",
+  "carCID": bafkreicwtpvd3fp6zw3ognbltvza3ho6tv4lihemlvy3lr36k2bgshfwmi
     "archive": "Det Levende Arkivet",
     "status": "ACTIVE",
     "designObjective": "Complete self-contained definition of sovereign land anchoring, identity separation from commercial fictions, and First Record Wins provenance."

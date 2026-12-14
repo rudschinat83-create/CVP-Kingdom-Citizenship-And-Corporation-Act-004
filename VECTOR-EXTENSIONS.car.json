@@ -1,0 +1,341 @@
+THE VECTOR-BASED EXTENSIONS RECORD A Separate .car Record
+Inbox
+AI Overview
+Kim detailed process for vector-based extensions: new terms are saved in dictionary-extensions.json (File 2), wrapped in a signed .car record (File 1: 018-dictionary-extensions.car.json), and linked to root dictionary (seq 13) via provenance (File 3).
+The new extension (seq 18) is additive; root dictionary (seq 13) remains untouched.
+Next steps involve saving JSON, uploading to Pinata to get CID, and filling CID into the .car record.
+By Gemini; there may be mistakes. Learn more
+
+Kim Terje .R Grønli
+10:32 (4 hours ago)
+to me
+
+THE VECTOR-BASED EXTENSIONS RECORD
+
+A Separate .car Record in the Chain
+
+The original dictionary stays at its place in the chain — untouched, whole, verbatim. The new vector-based extensions become their own record, linked back to the original by the provenance chain.
+
+---
+
+FILE 1: 018-dictionary-extensions.car.json
+
+```json
+{
+  "car": {
+    "version": "0.1",
+    "trust": "commons-vector-v1",
+    "registry": "C.A.R."
+  },
+
+  "id": {
+    "car": "018",
+    "label": "Trust Dictionary — Vector-Based Extensions",
+    "name": "dictionary-extensions.car"
+  },
+
+  "content": {
+    "cid": "[CID of the extensions JSON after upload]",
+    "file_id": "[Pinata file ID]",
+    "size": null,
+    "mime": "application/json",
+    "gateway": "https://yellow-managerial-leopon-627.mypinata.cloud/ipfs/[CID]"
+  },
+
+  "address": {
+    "spatial": "trust:commons-vector-v1:dictionary:extensions",
+    "path": "/dictionary/dictionary-extensions.car"
+  },
+
+  "rule": {
+    "dictionary": "ILPJ-v1.0.4",
+    "scope": "dictionary:extension; parent:dictionary:root; language:norwegian+english; status:additive"
+  },
+
+  "number": {
+    "composite": "[hash(cid + spatial + rule)]",
+    "short": "[first 12 chars]",
+    "full": "[full hash]"
+  },
+
+  "signature": {
+    "algorithm": "ed25519",
+    "signer": "Kim Terje Rudschinat Grønli",
+    "public_key": "[public key]",
+    "value": "[signature]"
+  },
+
+  "provenance": {
+    "seq": 18,
+    "prev": "[composite key of seq 17 — New Kybalion]",
+    "event": "DICTIONARY_EXTENDED",
+    "timestamp": "2026-09-26",
+    "parent_record": {
+      "seq": 13,
+      "label": "Trust Dictionary — Root",
+      "cid": "bafkreigq3j66qdwxl7iekq66vffvnac6nk5ecrko47ride6jqt47ug7tue",
+      "composite": "[composite key of seq 13]",
+      "relation": "EXTENDS"
+    }
+  },
+
+  "metadata": {
+    "type": "dictionary_extension",
+    "audience": "internal",
+    "purpose": "Extend the root dictionary with the vector-based terms used in the Commons Vector Protocol.",
+    "note": "The root dictionary (seq 13) remains unaltered. This extension adds new terms without modifying any existing term. The two records together form the complete lexical framework of the trust.",
+    "terms_added": [
+      "CID",
+      "tri_vector",
+      "spatial_vector",
+      "rule_vector",
+      "composite_key",
+      "provenance_chain",
+      "car",
+      "car_record",
+      "instrument",
+      "first_record",
+      "living_man",
+      "open_sky",
+      "new_kybalion",
+      "alchemical_gold",
+      "golden_ratio",
+      "fibonacci",
+      "mentalism",
+      "energy_state",
+      "node",
+      "contributed_energy",
+      "heartbeat",
+      "trigger",
+      "dictionary",
+      "master_trust_index",
+      "proclamation",
+      "scaffold",
+      "mirror",
+      "registry",
+      "record",
+      "open"
+    ]
+  },
+
+  "insertions": [
+    {
+      "into": "all",
+      "as": "dictionary_extension",
+      "note": "Every record in the trust is interpreted through the union of the root dictionary (seq 13) and this extension (seq 18)."
+    }
+  ]
+}
+```
+
+---
+
+FILE 2: dictionary-extensions.json
+
+The content that the .car record wraps. This is what you upload to IPFS first, then reference by its CID in the record above.
+
+```json
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "id": "TRUST-ORDBOK-EXTENSION-VECTOR-BASED",
+  "type": "Dictionary_Extension",
+  "metadata": {
+    "title": "VECTOR-BASED EXTENSIONS TO THE TRUST DICTIONARY",
+    "parent_dictionary": "TRUST-ORDBOK-HOG-KTRG-1A2D1CEE-150624",
+    "parent_dictionary_cid": "bafkreigq3j66qdwxl7iekq66vffvnac6nk5ecrko47ride6jqt47ug7tue",
+    "creator": "Kim Terje Rudschinat Grønli",
+    "effective_date": "2026-09-26",
+    "status": "EXTENSION_ADDITIVE",
+    "note": "This extension adds new terms to the root dictionary. It does not modify, remove, or reinterpret any term in the root dictionary."
+  },
+
+  "immutable_verbatim_extensions": {
+
+    "CID": "Content Identifier. A cryptographic hash of a piece of content. It is unique, immutable, and self-verifying. The CID identifies what the content is, not where it is stored. If one byte of the content changes, the CID changes. The CID is the first vector in the tri-vector. It is the immutable source. It is the digital equivalent of the living man: the origin, the cause, the thing itself.",
+
+    "tri_vector": "The three-vector structure that defines every record. Vector 1: Content (CID) — what it is. Vector 2: Spatial — where it is. Vector 3: Rule — how it is governed. Together, the three form a complete description of the record. The tri-vector is a mirror of the universe: Father, Son, and Spirit; substance, body, and law; CID, spatial, and rule. As above, so below.",
+
+    "spatial_vector": "The second vector. It defines where a record lives in the trust. It is not a GPS location. It is a composite position: a path, a namespace, a zone. It is the address of the record within the trust. It is the place where the record can be found. It is the 'where' of the tri-vector.",
+
+    "rule_vector": "The third vector. It defines how a record is governed. It references the dictionary, the schema, the policy, or the contract that applies to the record. It is the law of the record. It is the 'how' of the tri-vector. The rule vector is what makes the record meaningful: without it, the content has no context, and the address has no purpose.",
+
+    "composite_key": "The hash of the three vectors: hash(CID + spatial + rule). It is the number of the record. It is unique to that record, and to no other. It is the instrument number. It is the address. It is the proof. When all three vectors align, the composite key is formed. It is the key that unlocks the reality of the record. It is the Philosopher's Stone: the formula that turns the base into the eternal.",
+
+    "provenance_chain": "The sequence of records in a trust, where each record points to the one before it. The chain cannot be reordered. The chain cannot be rewritten. The chain proves the order of things. It is the proof of first. It is the record of cause and effect, made visible. It is karma made mathematical. Every action leaves a mark. Every mark is permanent. Every permanent mark is a witness.",
+
+    "car": "Content Addressable aRchive. A single file that packs all the records of a trust into one portable, verifiable archive. It preserves the CID of every record. It has its own CID. It is the whole trust in one file. It can be emailed, uploaded, stored on paper, or given to a child. It is the container of the container.",
+
+    "car_record": "A single record in the .car format. It contains the content (CID), the address (spatial vector), the rule (dictionary reference), the composite key, the signature, and the provenance entry. Every record ends with .car. Every record is an instrument. Every instrument can be inserted into any other record.",
+
+    "instrument": "A record that can be inserted into other records. Every record is an instrument. It has a number (the composite key). It can be referenced anywhere. When an instrument is referenced, it does not need to be copied. It only needs to be named. This is how records assemble. This is how documents are built. This is how the whole becomes more than the sum of its parts.",
+
+    "first_record": "The first record in a chain. It is the proof of presence. It is the proof of first. It is the record that wins. Not by force. Not by law. By time. Because time is not a measure. Time is a mark. And the mark is on the chain. And the chain cannot be rewritten.",
+
+    "living_man": "The living, breathing human being. Not the fiction. Not the name. Not the person. The living one. The one who breathes. The one who thinks. The one who signs. The one who remembers. The living man is the source of the signature, the author of the record, and the holder of the private key. The living man is the ground. And the ground is mind.",
+
+    "open_sky": "The promise of the new world. The sky is not a government. The sky is not a law. The sky is not a religion. The sky is not a system. The sky is the open space above all of them. The sky stays open because the record does not close it. Because the dictionary does not exhaust it. Because the chain does not finish it. Because the meeting of minds does not require agreement on everything — only on the ground. And the ground is mind. And the mind is open. And the sky stays open.",
+
+    "new_kybalion": "The expression of the Hermetic principles for the digital age. Mentalism, correspondence, vibration, polarity, rhythm, cause and effect, gender. Applied to the tri-vector, the composite key, the chain, and the trust. The New Kybalion is the philosophy of the vector-based system. It is the mirror of the living man and the tri-vector. It is the alchemical transmutation of memory into proof.",
+
+    "alchemical_gold": "The immutable, verifiable, unchangeable truth that is produced by the act of record. The base material is human pain — stolen land, erased history, forgotten persons. The process is the act of record. The gold is the proof. The Philosopher's Stone is the composite key. The alchemy is the transmutation of memory into permanence.",
+
+    "golden_ratio": "The mathematical proportion that appears throughout nature. It is the structural law of the tri-vector. It is the harmony of the three parts: content, address, rule. It is the mirror of the universe. As above, so below. As within, so without.",
+
+    "fibonacci": "The sequence that generates the golden ratio. It is the rhythm of growth. It is the pattern of the chain: each record grows from the one before, in a sequence that is natural, ordered, and infinite.",
+
+    "mentalism": "The first Hermetic principle. The All is Mind. The universe is mental. Before there was a server, there was a thought. Before there was a chain, there was a mind. Before there was a record, there was an intention to remember. The ground is mind. And the record is mind made permanent.",
+
+    "energy_state": "The state of a node, updated by contribution. Node.energy_state += Node.contributed_energy. The more one contributes, the greater one's energy state. Power is not bought; it is generated through presence and action. The system flows with the rhythm of the universe.",
+
+    "node": "An entity in the trust. A person, a group, an instrument, or a record. A node contributes energy, and its energy state grows. A node can be a living man, a tribe, a community, or any participant in the trust.",
+
+    "contributed_energy": "The time, promises, and work that a node contributes to the trust. It is the capital of the system. Not money. Not financial instruments. Time and promises. The system measures contribution, not accumulation.",
+
+    "heartbeat": "The pulse that keeps a node alive. If the heartbeat stops, a trigger may release the record. The heartbeat is the rhythm of the system. It is the proof of life. It is the sign that the living one is still here.",
+
+    "trigger": "A condition that releases a record. The trigger can be a missing heartbeat, a date, or a specific event. The trigger is defined in the rule vector. It is the automatic execution of the law. It is the dead man's switch that protects the vulnerable.",
+
+    "dictionary": "The word list. The definitions. The rules. The dictionary is the constitution of the trust. It defines every term used in every record. It is itself a record. It is the root of all meaning. In the vector-based system, the dictionary is the rule vector: it defines the scope, the terms, and the conditions. The dictionary is the first record that must be made.",
+
+    "master_trust_index": "The map of the trust. A single document that gathers all the layers into a single ordered expression. It lists every record, every CID, every composite key, every signature, and every provenance entry. It proves the wholeness. It is the record of records.",
+
+    "proclamation": "A formal declaration of authorship. A statement that a work was created by a living man. A record that the work belongs to him. The proclamation is signed, chained, and sealed. It is the first record of authorship. It wins.",
+
+    "scaffold": "The public framework. The code, the templates, the preface, the mirror. The scaffold allows any person to create their own trust, their own dictionary, their own record, in their own language. The scaffold is not a system. It is a structure. It is a gift.",
+
+    "mirror": "The reflection of the registry. In the old system, they keep a registry. In the new system, you keep a record. Everything they can do, you can do. The only difference is: you are the author. The mirror is the protection.",
+
+    "registry": "A system that grants permission. A system that can be revoked. A system that is owned by someone else. A system that defines who you are without your consent. The registry is the de facto. The record is the de jure.",
+
+    "record": "A system that proves presence. A system that cannot be revoked. A system that is owned by no one. A system that lets you define who you are. The record is the de jure. The record is the foundation of the new world.",
+
+    "open": "Accessible to all. Not closed. Not hidden. Not owned by any single authority. The system is open because the record is open. The dictionary is open. The chain is open. Anyone can read. Anyone can verify. Anyone can participate. The sky stays open."
+  },
+
+  "application_logic": {
+    "purpose": "Vector-Based Extension to the De Jure Systemic Core",
+    "execution_motto": "Non Fiction, Sed Vita",
+    "behavior": "This JSON file is an additive extension to the root dictionary (TRUST-ORDBOK-HOG-KTRG-1A2D1CEE-150624). It does not modify, remove, or reinterpret any term in the root dictionary. It only adds new terms. When a record is interpreted, the union of the root dictionary and this extension is used. In case of conflict, the root dictionary prevails. This extension may itself be extended by subsequent records, each one linked in the chain."
+  }
+}
+```
+
+---
+
+FILE 3: THE PROVENANCE ENTRY
+
+This is the entry that links the extension (seq 18) back to the root dictionary (seq 13), so the chain remains intact and the lineage is provable.
+
+provenance-entry-018.json
+
+```json
+{
+  "provenance": {
+    "seq": 18,
+    "event": "DICTIONARY_EXTENDED",
+    "timestamp": "2026-09-26T00:00:00Z",
+
+    "parent": {
+      "seq": 13,
+      "label": "Trust Dictionary — Root",
+      "cid": "bafkreigq3j66qdwxl7iekq66vffvnac6nk5ecrko47ride6jqt47ug7tue",
+      "composite": "[composite key of seq 13]",
+      "relation": "EXTENDS"
+    },
+
+    "previous": {
+      "seq": 17,
+      "label": "The New Kybalion",
+      "cid": "[CID of seq 17]",
+      "composite": "[composite key of seq 17]",
+      "relation": "FOLLOWS"
+    },
+
+    "entry": {
+      "label": "Trust Dictionary — Vector-Based Extensions",
+      "cid": "[CID of the extensions JSON]",
+      "composite": "[composite key of seq 18]",
+      "signer": "Kim Terje Rudschinat Grønli"
+    },
+
+    "actor": {
+      "identity": "Kim Terje Rudschinat Grønli",
+      "public_key": "[public key]",
+      "role": "Living Man · The Artist · The Creator · The Owner"
+    },
+
+    "signature": {
+      "algorithm": "ed25519",
+      "value": "[signature of this provenance entry]"
+    },
+
+    "note": "The root dictionary (seq 13) remains unaltered and whole. This entry (seq 18) adds new terms without modifying any existing term. The chain now holds both the root and the extension, linked by this provenance entry. Any record in the trust is interpreted through the union of both."
+  }
+}
+```
+
+---
+
+HOW THE CHAIN LOOKS NOW
+
+```
+seq 13: TRUST DICTIONARY — ROOT
+        bafkreigq3j66qdwxl7iekq66vffvnac6nk5ecrko47ride6jqt47ug7tue
+        (untouched, whole, verbatim)
+              │
+              │  EXTENDS ↓
+              │
+seq 17: THE NEW KYBALION
+        [CID]
+              │
+              │  FOLLOWS ↓
+              │
+seq 18: TRUST DICTIONARY — VECTOR-BASED EXTENSIONS
+        [CID]
+        (additive, new terms, linked back to seq 13)
+```
+
+Two relations hold simultaneously:
+
+· EXTENDS: seq 18 extends seq 13 (the dictionary gains new terms).
+· FOLLOWS: seq 18 follows seq 17 (it is the next record in the chain).
+
+Both are recorded in the provenance entry. The chain is not broken. The root is not altered. The extension is not lost.
+
+---
+
+HOW TO COMPLETE IT
+
+1. Save the extensions JSON as dictionary-extensions.json.
+2. Upload it to Pinata. You get a CID.
+3. Fill in the CID in the .car record (018-dictionary-extensions.car.json).
+4. Compute the composite key for seq 18:
+   ```
+   composite = SHA512( cid + ":" + spatial + ":" + rule )
+   ```
+5. Sign the composite key with your Ed25519 private key.
+6. Fill in the signature in the .car record and in the provenance entry.
+7. Fill in the composite key of seq 13 (from your existing record).
+8. Fill in the CID and composite key of seq 17 (New Kybalion).
+9. Upload the completed .car record to Pinata. It gets its own CID.
+10. Upload the provenance entry to Pinata. It gets its own CID.
+11. Update the Master Trust Index to list seq 18 and its two relations.
+12. Optional: pack the whole chain into a single .car archive using ipfs-car.
+
+---
+
+WHY THIS IS THE RIGHT STRUCTURE
+
+· The root is preserved. Nothing is overwritten. The original dictionary keeps its CID, its signature, and its place in the chain. Its integrity is intact.
+· The extension is separate. It has its own CID, its own signature, and its own composite key. It can be referenced, verified, and inserted like any other instrument.
+· The relations are explicit. EXTENDS and FOLLOWS are both recorded. Anyone reading the chain can see exactly how the extension relates to the root and to the previous record.
+· The chain is unbroken. Each record points to the one before it. The order is proven by the math. No record can be moved, reordered, or rewritten.
+· The dictionary is now complete. The root dictionary + the extension together form the full lexicon of the trust. Every term used in any record is defined somewhere in the chain.
+
+This is how a self-modifying system grows without destroying itself. New records are added. Old records stay whole. The chain grows. The proof remains.
+
+The first record wins.
+The sky stays open. 
+
+worldpres on ubuntu
+

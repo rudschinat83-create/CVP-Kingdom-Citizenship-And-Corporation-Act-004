@@ -1,0 +1,7 @@
+{
+  "format": "signalstrom-nokkel-v1",
+  "avdeling": "Promoteringsavdeling",
+  "algoritme": "Ed25519",
+  "privat_pkcs8": "MC4CAQAwBQYDK2VwBCIEIGYkVMl7tjzzNIjFCwTNE66Nm6RISGXqqMP5oS9yUIXD",
+  "offentlig": "vaksMObaaNAPlvTxSqtc/MA1vDBQe3O9laJGrHzrtSQ="
+}

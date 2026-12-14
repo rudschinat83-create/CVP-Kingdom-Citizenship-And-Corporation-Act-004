@@ -1,0 +1,41 @@
+json
+{
+  "car": {
+    "version": "0.1",
+    "trust": "kybalion-sovereign-trust",
+    "registry": "C.A.R."
+  },
+  "id": {
+    "car": "00022",
+    "label": "On the Nullity of Administrative Deletion",
+    "name": "nullity-of-administrative-deletion.car.json"
+  },
+  "content": {
+    "cid": "[generated_cid_here]",
+    "gateway": "https://ipfs.io/ipfs/[generated_cid_here]",
+    "mime": "application/json"
+  },
+  "address": {
+    "spatial": "trust:kybalion:law:deletion:nullity",
+    "path": "/law/deletion/nullity-of-administrative-deletion.car.json"
+  },
+  "rule": {
+    "dictionary": "TRUST-ORDBOK-v2.0-IPFS",
+    "scope": "deletion:true; nullity:true; restoration:true; public:true"
+  },
+  "number": {
+    "composite": "[SHA512(cid+spatial+rule)]"
+  },
+  "signature": {
+    "algorithm": "ed25519",
+    "signer": "Kim Terje Rudschinat Grønli",
+    "public_key": "[public_key]",
+    "value": "[signature_value]"
+  },
+  "provenance": {
+    "seq": 22,
+    "prev": "[composite_key_of_seq_21]",
+    "event": "ADMINISTRATIVE_DELETION_NULLIFIED",
+    "timestamp": "2026-11-24T12:00:00Z"
+  }
+}

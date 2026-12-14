@@ -1,0 +1,7 @@
+{
+  "format": "signalstrom-nokkel-v1",
+  "avdeling": "Redaksjon (filter)",
+  "algoritme": "Ed25519",
+  "privat_pkcs8": "MC4CAQAwBQYDK2VwBCIEIBjVMQHStJLgGFDrP8QRmoOrgJlJYDFp3OXwX5JbX2hK",
+  "offentlig": "Pr56kfWXVQXUgMfW6Jh2ng2PMXbooBvJLcwS03fF+vo="
+}

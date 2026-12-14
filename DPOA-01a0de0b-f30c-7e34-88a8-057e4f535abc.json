@@ -1,0 +1,151 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "id": "DPOA-HOG-KTRG-1A2D1CEE-150624",
+  "type": "Sovereign_Durable_Power_of_Attorney",
+  "metadata": {
+    "title": "IRREVOCABLE DURABLE POWER OF ATTORNEY",
+    "document_reference": "HOGGCOR-KTRG-DPOA-019e797c-2d29-76d8-bd17-00811a2d1cee-05/30/2026",
+    "associated_trust_certificate": "TRUSTHOG-KTRG-1A2D1CEE-150624",
+    "master_protocol_reference": "HOGGCOR-KTRG-IPFS-019e797c-2d29-76d8-bd17-00811a2d1cee-06/15/2024",
+    "issuing_office": "House of Grønli - Grønli Court of Records",
+    "administrative_office": "Administrativt Kontor for Fiktive Navn og Suverenitet",
+    "registration_situs": "Peoples Court of Terra Australis",
+    "registrar_witness": "Cristine Mary (Living Woman)",
+    "effective_date": "2026-05-30",
+    "timestamp_epoch": 1777573730,
+    "status": "RECORDED_IN_TRUST"
+  },
+  "jurisdiction": {
+    "primary": "International Land & Soil",
+    "traditional": "Nordisk Odelsrett / Óðalrétt / Norwegian Natural Law",
+    "ecclesiastical_anchor": "Ecclesiastical Jurisdiction, Nation of the Aethergard Amnesty Coalition",
+    "commercial_framework": [
+      "Uniform Commercial Code (UCC) Article 3",
+      "UCC Article 1-308",
+      "Vekselloven (1932)",
+      "Gjeldsbrevloven",
+      "Forvaltningsloven § 12"
+    ]
+  },
+  "parties": {
+    "principal_debtor": {
+      "ens_legis": "KIM TERJE RUDSCHINAT GRØNLI",
+      "capacity": "Corporate Franchise / Artificial Entity / Legal Fiction",
+      "commercial_registry": "NORWAY, KINGDOM OF",
+      "controlled_variants": [
+        "KIM RUDSCHINAT GRØNLI",
+        "KIM T RUDSCHINAT GRØNLI",
+        "KIM TERJE R. GRØNLI",
+        "RUDSCHINAT GRØNLI"
+      ],
+      "standing": "Taxpayer within the de facto commercial matrix"
+    },
+    "agent_and_beneficiary": {
+      "name": "Kim Terje Rudschinat Grønli",
+      "capacity": "Living Natural Man / Beneficiary / Secured Party",
+      "title": "King of the Nation of the Aethergard Amnesty Coalition",
+      "standing": "Inhabitant on Land and Soil (Private Unincorporated)",
+      "birth_date": "1983-12-07",
+      "domicile": {
+        "land_address": "Strandgata 5",
+        "city": "Lillesand",
+        "state_region": "Agder",
+        "postal_code": "NO 4790",
+        "mailing_address": "Fagertunveien 38, Lillesand NO 4790"
+      },
+      "contact": {
+        "phone": "+47 98836688",
+        "email": "Ktrgvendor@hotmail.com",
+        "linktree": "https://linktr.ee/polliville"
+      }
+    },
+    "lawyer_in_fact_proxy": {
+      "entity_name": "RUDSCHINAT & Rudschinat law firm",
+      "authority": "Forvaltningsloven § 12",
+      "liability": "Without Recourse / UCC 1-308"
+    },
+    "trust_structure": {
+      "name": "Aethergard Ministry Trust",
+      "governance": "Common Law Right of Contract",
+      "trustees": [
+        "House of Grønli Grønli Court of Records",
+        "Administrativt Kontor For Fiktive Navn Og Suvrenitet"
+      ]
+    }
+  },
+  "jurisdictional_declaration": {
+    "separation_of_status": "The living man Kim Terje Rudschinat Grønli is completely distinct from the artificial entity KIM TERJE RUDSCHINAT GRØNLI. The man operates de jure on land and soil, while the fiction operates de facto in commerce.",
+    "copyright_notice": "KIM TERJE RUDSCHINAT GRØNLI (C) All Rights Reserved, Without Regress. Unauthorized commercial use by third parties constitutes fraud.",
+    "applicable_law": "The Agent operates under Natural Law, governed by the Golden Rule: Do no harm to others or their property, and maintain complete transparency in contracts. No corporate statutes, policy, or codes from NORWAY, KINGDOM OF can override this standing.",
+    "international_status": "In transactions with the federal corporation known as 'United States' and other foreign commercial entities, this structure operates as a Foreign Government as defined in 18 USC 11, operating strictly in a state of Peace."
+  },
+  "delegation_of_powers": {
+    "grant_of_authority": "The Principal hereby completely, irrevocably, and permanently legalizes, transfers, and delegates all administrative control, right, title, interest, and signature authority to the living man, Agent, and Beneficiary Kim Terje Rudschinat Grønli.",
+    "authorized_actions": [
+      {
+        "category": "Banking, Finance & Prosperity Systems",
+        "powers": "Authority to open, manage, convert, and close accounts, including Prepaid Prosperity Accounts within the Global Prosperity System (Love-Onomics), linked to the Aethergard Ministry Trust. Absolute access to asset-backed lawful money free of central bank control."
+      },
+      {
+        "category": "Indorsements, Novation & Setoff",
+        "powers": "Exclusive power to sign and indorse all negotiable instruments and commercial claims via qualified indorsements. Power to execute full or partial Novation, and tender instruments for Accord and Satisfaction (Setoff/Discharge) under Forvaltningsloven § 12."
+      },
+      {
+        "category": "Asset & Collateral Governance",
+        "powers": "Full governance over all tangible and intangible assets, automobiles in non-commerce, real estate, and intellectual property secured via UCC-1 financing statements within the Grønli Court of Records."
+      },
+      {
+        "category": "Administrative & Court Standing",
+        "powers": "Power to represent the Principal before all de facto corporations, administrative bodies, and courts. Power to issue Notices of Liability and reject any claims raised Ultra Vires, without ever waiving absolute jurisdictional immunity."
+      }
+    ]
+  },
+  "indorsement_defaults": {
+    "type": "Qualified Indorsement",
+    "text": "WITHOUT RECOURSE. Pay to the order of: Aethergard Ministry Trust. By: /s/ House of Grønli Grønli Court of Records, Trustee.",
+    "governing_rules": "UCC 3-204 / Vekselloven § 15. WILL NEVER BE A BLANK INDORSEMENT."
+  },
+  "immutable_archive_links": {
+    "master_ucc1_cid": "ipfs://bafkreigz4qjiomnj25s306etiyos772f7h3pgz66aqzadq3l23gzkkstwq",
+    "business_certificate_hog_gcor": "ipfs://bafybeiaeeu3snd7x6defddnvo32as52hwlamkirk5co5huqeenm5y36bkm",
+    "business_certificate_akfns": "ipfs://bafybeig3axilemritetrgvemg4ryqzoe4kuvd6omodzihq7ilmuvim35oa",
+    "business_certificate_ktrg": "ipfs://bafybeid56eujbn33624adg3uj55fbikscps3tfdnyn6wadbl2k6yv7o2pe"
+  },
+  "duration_and_totality": {
+    "irrevocability": "This Durable Power of Attorney is created via the de jure right of private contract, is completely irrevocable, and remains in full force on land and soil ad infinitum.",
+    "continuity": "This agreement shall not be affected by any commercial insolvency, bankruptcy, or subsequent administrative or physical incapacity of the Principal. It can only be modified or canceled in writing by the Agent himself.",
+    "private_fee_schedule": {
+      "currency": "Gold Ounce (XAU)",
+      "administrative_interaction_per_hour": 0.5,
+      "third_party_intervention_multiplier": 77
+    }
+  },
+  "execution_and_signatures": {
+    "declaration": "Signed and brought into existence in good faith, without prejudice, recourse, or injury on land and soil.",
+    "endorsement_clause": "WITHOUT RECOURSE – UCC 1-308",
+    "signatories": {
+      "agent_beneficiary_owner": {
+        "name": "Kim Terje Rudschinat Grønli",
+        "capacity": "Agent, Beneficiary, and Secured Party Owner of KIM TERJE RUDSCHINAT GRØNLI",
+        "trustee_status": "Co-Trustee for House of Grønli, Grønli Court of Records",
+        "autograph_format": "/s/ Kim Terje Rudschinat Grønli",
+        "verification_method": "Inked Fingerprint / Private Red Seal Logged in QRS"
+      },
+      "trustees_witness": [
+        {
+          "entity": "House of Grønli Grønli Court of Records",
+          "capacity": "Trustee"
+        },
+        {
+          "entity": "Administrativt Kontor For Fiktive Navn Og Suvrenitet",
+          "capacity": "Trustee"
+        }
+      ]
+    },
+    "application_logic": {
+      "purpose": "SaaS Infrastructure Immutable Anchor / Durable Power of Attorney",
+      "execution_motto": "Non Fiction, Sed Vita",
+      "behavior": "When an allonge, notice, or document is generated under this profile, this JSON file serves as the definitive historical legal archive precedent to verify delegation of powers and sovereign status automatically."
+    }
+  }
+}

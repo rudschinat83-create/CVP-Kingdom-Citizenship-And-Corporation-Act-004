@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2019-09/schema",
+  "title": "CVP-Citizen-EIN-Instrument",
+  "version": "1.1.0",
+  "namespace": "commons-vector-v1",
+  "instrument_id": "028-CVP-CITIZEN-EIN",
+  "metadata": {
+    "title": "CVP Citizen Sovereign EIN & Provenance Issuance Instrument",
+    "description": "Issues a sovereign Enterprise/Entity Identification Number (EIN) via Det Levende Arkivet, using numeric-only file-IDs and birth dates. Fully integrated with CVP Kingdom citizenship and corporate naturalization protocols.",
+    "timestamp": "2026-11-01T12:37:00Z",
+    "issuing_authority": "Det Levende Arkivet / Commons Vector Protocol"
+  },
+  "tri_vector": {
+    "tri_vector": "1a0de0b-f30c",
+    "spatial_vector": "trust:commons-vector-v1:citizen:ein-028",
+    "rule_vector": "dictionary:TRUST-ORDBOK-v2.0-IPFS.json; policy:cvp-citizen-ein-issuance"
+  },
+  "citizen_record": {
+    "sovereign_name": "Kim Terje Rudschinat Grønli",
+    "legal_fiction_name": "KIM TERJE RUDSCHINAT GRØNLI",
+    "file_identifier": "019e797c-2d29-76d8-bd17",
+    "birth_date_numeric": "19831207",
+    "cvp_citizen_id": "07121983011",
+    "cvp_enterprise_id": "831207019",
+    "jurisdictional_status": "Naturalized Sovereign Citizen / Non-Debt Trust Node",
+    "ein_issuance": {
+      "assigned_ein": "CVP-EIN-19831207-019e797c",
+      "registry": "Det Levende Arkivet Sovereign Ledger",
+      "nature": "Autonomous operational identifier bound to cryptographic File-ID and structural EIN specs"
+    }
+  },
+  "provenance_chain": {
+    "chain_mechanism": "Append-only SHA-512 cryptographic chain linking directly to subsequent kingdom citizenship act.",
+    "time_interface": "Pure event-driven sequencing (Non-statutory chronological anchoring)"
+  },
+  "chain": {
+    "root": "SELF",
+    "previous": "027-STATE-COMPANIES-ACT-SYNTHETIC-STATUS",
+    "next": "031-KINGDOM-CITIZENSHIP-ACT"
+  },
+  "signature": {
+    "algorithm": "ed25519",
+    "status": "signed_by_det_levende_arkivet_node",
+    "verification_proof": "SHA-512 content-addressing commit"
+  }
+}

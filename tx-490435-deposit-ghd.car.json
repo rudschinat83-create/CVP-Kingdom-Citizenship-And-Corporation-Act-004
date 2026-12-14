@@ -1,0 +1,89 @@
+{
+  "car": {
+    "version": "0.1",
+    "trust": "commons-vector-v1",
+    "registry": "C.A.R.",
+    "branch": "main/master-ledger"
+  },
+  "id": {
+    "car": "490435",
+    "label": "GHD Deposit Transaction 490435 — House of Grønli Master Account",
+    "name": "tx-490435-deposit-ghd.car.json"
+  },
+  "content": {
+    "cid": "bafkreid36af9d6bac8cb214cf4869c28001c4daefa9827a4f2b89df75a",
+    "mime": "application/json"
+  },
+  "address": {
+    "spatial": "trust:commons-vector-v1:transactions:490435",
+    "path": "/transactions/tx-490435-deposit-ghd.car.json"
+  },
+  "rule": {
+    "dictionary": "TRUST-ORDBOK-v2.0-IPFS.json",
+    "dictionary_cid": "bafkreiah7zzhane2iwpijyx7qiuwajqbmaep3a4pnvuo5f4jcakm4ibnzi",
+    "scope": "deposit_transaction:verified"
+  },
+  "tri_vector": {
+    "tri_vector": "1a0de0b-f30c",
+    "spatial_vector": "7e34-88a8",
+    "rule_vector": "057e4f535abc"
+  },
+  "body": {
+    "schema": "commons-vector-v1/deposit-transaction-record",
+    "version": "1.0.0",
+    "document_id": "TX-490435-GHD-DEPOSIT",
+    "created_at": "2026-11-14T17:24:00Z",
+    "genesis_anchor": {
+      "dictionary": "TRUST-ORDBOK-v2.0-IPFS.json",
+      "cid": "bafkreiah7zzhane2iwpijyx7qiuwajqbmaep3a4pnvuo5f4jcakm4ibnzi",
+      "tri_vector": "1a0de0b-f30c",
+      "spatial_vector": "7e34-88a8",
+      "rule_vector": "057e4f535abc"
+    },
+    "transaction_details": {
+      "transaction_id": "490435",
+      "timestamp": "2026-11-14T17:24:00Z",
+      "account_number": "6897090694",
+      "account_label": "Commerce Bank Master Account GHD",
+      "customer": {
+        "entity_name": "House of Grønli, Grønli Court of Records",
+        "address": "Fagertunveien",
+        "city": "Lillesand",
+        "region": "Agder",
+        "postal_code": "4790",
+        "country": "Norway"
+      },
+      "source": {
+        "email_ref": "gay4horse@gmail.com",
+        "account_number": "5053455662"
+      },
+      "credit_details": {
+        "type": "Credit",
+        "currency": "GHD",
+        "amount": 2500.0,
+        "status": "Executed"
+      },
+      "fund_allocation": {
+        "primary_department": "Avdeling 200 (Unrestricted Liquidity Reserve / Frie Midler)",
+        "love_onomics_base_val_usd": 2500.0,
+        "love_onomics_amplified_gold_val_usd": 948775.0
+      }
+    },
+    "provenance": {
+      "portal_url": "https://no-foundation.base44.app/DetLevendeArkivet",
+      "namespace": "commons-vector-v1",
+      "first_record_wins": true,
+      "practice": "Observe -> Record -> Sign -> CID -> Archive",
+      "prev": "bafkreiah7zzhane2iwpijyx7qiuwajqbmaep3a4pnvuo5f4jcakm4ibnzi"
+    }
+  },
+  "number": {
+    "composite": "ce5825cc1b0d1257ccf5b5428f6dcf1141beef497849ad3b85916c41a3eb25dede7bf7a70b1344b45e3f552cda1f27ce6572df8814f161106e6c71b2a9a269c4"
+  },
+  "signature": {
+    "algorithm": "ed25519",
+    "signer": "House of Grønli Grønli Court of Records",
+    "public_key": "aec586699e00ad0007cab3a9785321abaa1baa8978c353d57cbb7e6b8c37ecb2",
+    "value": "5c9fd7f3f97102d7b0f67b17de7699aea3aea95a2de15ca1ddd04c7dcb13b6e6c6494a3a978cecfa58ba5aa94fba631ab7f0bbbd6eded1d6006df658116db80b"
+  }
+}

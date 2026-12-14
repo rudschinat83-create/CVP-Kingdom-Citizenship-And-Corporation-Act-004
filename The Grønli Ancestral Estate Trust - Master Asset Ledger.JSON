@@ -1,0 +1,22 @@
+{
+  "protocol": "commons-vector-v1",
+  "type": "MASTER_ASSET_LEDGER",
+  "title": "The Grønli Ancestral Estate Trust - Master Asset Ledger",
+  "trust_uuid": "77a329f4-e5ea-4ed0-b389-50f2b90ea573",
+  "grantor_claim": "Kim Terje Rudschinat Grønli (Paramount Claim on DNA/Biomass)",
+  "jurisdiction": "Unincorporated Land and Soil / Allodial Title / Odalsrett 1274",
+  "status": "In Peace / Sovereign National",
+  "governance_framework": "AXION-INTELLIGENCE SIS-OS v1.0",
+  "financial_motor": "Global Family Group (GFG) Prosperity Union",
+  "anchored_assets": [
+    "Operation Sovereign Restoration",
+    "Sole Survivorship Declaration",
+    "AXION Intelligence Architecture",
+    "All 26 IPFS CIDs"
+  ],
+  "motto": "Non Fiction, Sed Vita",
+  "mathematical_inevitability": "Once encoded, the truth cannot be re-encrypted.",
+  "spatial_vector": "trust:kybalion:ledger:ancestral_estate",
+  "rule_vector": "ancestral:true; master_ledger:true; allodial:true; immutable:true",
+  "intent": "To serve as the final, immutable master ledger for the Grønli Ancestral Estate Trust, bridging the physical Certificate of Trust with the digital IPFS archive."
+}

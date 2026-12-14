@@ -1,0 +1,224 @@
+{
+  "cvp": "2.0",
+  "exported_utc": "2026-11-30T01:38:13.376Z",
+  "namespace": "commons-vector-v1",
+  "dictionary": {
+    "name": "TRUST-ORDBOK-v2.0-IPFS.json",
+    "cid": "bafkreiah7zzhane2iwpijyx7qiuwajqbmaep3a4pnvuo5f4jcakm4ibnzi"
+  },
+  "root": "bafkrgqa5zrsa7xisfx7a6qxbrhth5f4qiufkfyrx5pjtmnoijimrcvgxga7spv6ciewvvaoxqnxur3pgus73qy7cysczxmmghuwbz5eqfef2y",
+  "instruments": [
+    {
+      "cvp": "2.0",
+      "namespace": "commons-vector-v1",
+      "dictionary": {
+        "name": "TRUST-ORDBOK-v2.0-IPFS.json",
+        "cid": "bafkreiah7zzhane2iwpijyx7qiuwajqbmaep3a4pnvuo5f4jcakm4ibnzi"
+      },
+      "name": "Analytisk rapport: CVP, jurisdiksjon, lovvalg og gateway-adresse",
+      "instrument": {
+        "tri_vector": {
+          "genesis": {
+            "author_key": "T9t73qWE2x5F5sxh_bTQKOItRz-ffqyQymDYyz_QLRg",
+            "created_utc": "2026-10-21T15:21:00.779Z",
+            "intent": "nalysere hvordan «non-jurisdictional» og «non-statutory» brukes i CVP-materialet, hvordan jurisdiksjons- og stedsopplysninger spriker mellom dokumentene, og hva det betyr at tillitsordbokens adresse er en IPFS-gateway."
+          },
+          "action": {
+            "type": "text",
+            "payload_cid": "bafkrgqaegrfhwytgqbl4bijgv7c7r36uklrgch5rpyrx6e65k4a2l5g3enlbpnpubvs2yxd6ovvpsxv6t5my47icn4bbxdcshu2lvcohuaipa",
+            "payload_cid_mode": "raw-sha512",
+            "payload_hash": "04344a7b62668057c0a126afc5f8efd452e2611fb17e237f13dd5701a5f4db235617b5f40d65ac5c7e756af95ebe9f598e7d026f021b8c523d34ba89c7a010f0"
+          },
+          "seal": {
+            "algo": "Ed25519",
+            "signature": "de83WZ8yJESGRW83Pjm0jjqGomYxZQwNGaSS8R_8SZjwoCwyHIQOv18tfHVeI9-V0TkcNALDNplgDr89UvpnBw",
+            "pubkey_ref": "T9t73qWE2x5F5sxh_bTQKOItRz-ffqyQymDYyz_QLRg"
+          }
+        },
+        "chain": {
+          "prev": "GENESIS",
+          "depth": 0,
+          "root": "SELF"
+        },
+        "meta": {
+          "registered_by": "Kim Terje Gronli",
+          "spatial_vector": "",
+          "rule_vector": "",
+          "labels": []
+        }
+      },
+      "self_cid": "bafkrgqa5zrsa7xisfx7a6qxbrhth5f4qiufkfyrx5pjtmnoijimrcvgxga7spv6ciewvvaoxqnxur3pgus73qy7cysczxmmghuwbz5eqfef2y"
+    },
+    {
+      "cvp": "2.0",
+      "namespace": "commons-vector-v1",
+      "dictionary": {
+        "name": "TRUST-ORDBOK-v2.0-IPFS.json",
+        "cid": "bafkreiah7zzhane2iwpijyx7qiuwajqbmaep3a4pnvuo5f4jcakm4ibnzi"
+      },
+      "name": "CVP-MASTER-ANCHOR-001",
+      "instrument": {
+        "tri_vector": {
+          "genesis": {
+            "author_key": "T9t73qWE2x5F5sxh_bTQKOItRz-ffqyQymDYyz_QLRg",
+            "created_utc": "2026-10-31T22:02:22.992Z",
+            "intent": ""
+          },
+          "action": {
+            "type": "text",
+            "payload_cid": "bafkreiah7zzhane2iwpijyx7qiuwajqbmaep3a4pnvuo5f4jcakm4ibnzi",
+            "payload_cid_mode": "external",
+            "payload_hash": "c2a5260869c6374cfc05f6949e2b212b4f9b570b54a4d3490c1849defa7b70db34c98168dc254fc1700ab1c3fb04b3628cd9e7d49db0c9f400cff6b295b68f94"
+          },
+          "seal": {
+            "algo": "Ed25519",
+            "signature": "UcHC_eZnfQvuMq8ywLvbcpZYaE013wQorzmacHxJ-lt2Tu41IuMQj8FbDpR8tsIcFr4CF_Kn9Uykt-s-9HrLCg",
+            "pubkey_ref": "T9t73qWE2x5F5sxh_bTQKOItRz-ffqyQymDYyz_QLRg"
+          }
+        },
+        "chain": {
+          "prev": "bafkrgqa5zrsa7xisfx7a6qxbrhth5f4qiufkfyrx5pjtmnoijimrcvgxga7spv6ciewvvaoxqnxur3pgus73qy7cysczxmmghuwbz5eqfef2y",
+          "depth": 1,
+          "root": "bafkrgqa5zrsa7xisfx7a6qxbrhth5f4qiufkfyrx5pjtmnoijimrcvgxga7spv6ciewvvaoxqnxur3pgus73qy7cysczxmmghuwbz5eqfef2y"
+        },
+        "meta": {
+          "registered_by": "",
+          "spatial_vector": "",
+          "rule_vector": "",
+          "labels": []
+        }
+      },
+      "self_cid": "bafkrgqf6qskfa5x5wnrndsfitinyg2heubfiy5ynuq27dsm6dnnsdh6wu7c7bvswgaux4k3sbyf4bjz6qr6ubjdidf56c3yg77eay2xeukpk2"
+    },
+    {
+      "cvp": "2.0",
+      "namespace": "commons-vector-v1",
+      "dictionary": {
+        "name": "TRUST-ORDBOK-v2.0-IPFS.json",
+        "cid": "bafkreiah7zzhane2iwpijyx7qiuwajqbmaep3a4pnvuo5f4jcakm4ibnzi"
+      },
+      "name": "CVP-MASTER-ANCHOR-001",
+      "instrument": {
+        "tri_vector": {
+          "genesis": {
+            "author_key": "T9t73qWE2x5F5sxh_bTQKOItRz-ffqyQymDYyz_QLRg",
+            "created_utc": "2026-11-01T22:23:23.444Z",
+            "intent": "sovereign_territory_and_legal_anchor"
+          },
+          "action": {
+            "type": "text",
+            "payload_cid": "bafkreicwtpvd3fp6zw3ognbltvza3ho6tv4lihemlvy3lr36k2bgshfwmi",
+            "payload_cid_mode": "external",
+            "payload_hash": "e8564a40ae569fcb61ae6101d3f4d365e1fd90f7da4eec0a0181968f46126ca9ffe9ad1a9d0405b54053b853423d4d167380e89a9209ac5d343620606848d8d6"
+          },
+          "seal": {
+            "algo": "Ed25519",
+            "signature": "YwPaXeD8R6dsDM9XPd5m2lrigMZiHd4Rcrvl17_YFadYjbxz2nULP73dSS9SsAudl4nZC3cVjEP1RBf2A9QjBA",
+            "pubkey_ref": "T9t73qWE2x5F5sxh_bTQKOItRz-ffqyQymDYyz_QLRg"
+          }
+        },
+        "chain": {
+          "prev": "bafkrgqf6qskfa5x5wnrndsfitinyg2heubfiy5ynuq27dsm6dnnsdh6wu7c7bvswgaux4k3sbyf4bjz6qr6ubjdidf56c3yg77eay2xeukpk2",
+          "depth": 2,
+          "root": "bafkrgqa5zrsa7xisfx7a6qxbrhth5f4qiufkfyrx5pjtmnoijimrcvgxga7spv6ciewvvaoxqnxur3pgus73qy7cysczxmmghuwbz5eqfef2y"
+        },
+        "meta": {
+          "registered_by": "",
+          "spatial_vector": "",
+          "rule_vector": "",
+          "labels": []
+        }
+      },
+      "self_cid": "bafkrgqg3dvu73zgl3fyxz3ftemqww47b5b45le5uv2d3zjmyraiifv2aydsoi2cgd5k5z2ohfwvqrb5vx6hg5zymju4lf3fhwtvwi2vle6ln6"
+    },
+    {
+      "cvp": "2.0",
+      "namespace": "commons-vector-v1",
+      "dictionary": {
+        "name": "TRUST-ORDBOK-v2.0-IPFS.json",
+        "cid": "bafkreiah7zzhane2iwpijyx7qiuwajqbmaep3a4pnvuo5f4jcakm4ibnzi"
+      },
+      "name": "CVP-Kingdom-Citizenship-And-Corporation-Act",
+      "instrument": {
+        "tri_vector": {
+          "genesis": {
+            "author_key": "T9t73qWE2x5F5sxh_bTQKOItRz-ffqyQymDYyz_QLRg",
+            "created_utc": "2026-11-20T17:27:06.202Z",
+            "intent": "Constitutional foundation for CVP Kingdom: Defines ALL-CAPS as corporate fictions, birth certificates (MCO) as citizenship proof, common law trusts as sovereign nations, and establishes 11-digit personal IDs (with check digits) and 9-digit commercial IDs (EIN/ITIN equivalents)"
+          },
+          "action": {
+            "type": "text",
+            "payload_cid": "bafkreigpsu6pgk375vg2m7bboagxygwxnniapolffnetijx6xaljhzr4ky",
+            "payload_cid_mode": "external",
+            "payload_hash": "272e5c8de5ae5727c7fd830c286f0dde96829898e066fbd7ec86e46efa9e64089d3539c441cb8f0e71c5f417b6725b6647819d5b7e7843d1f288893c54d45d9b"
+          },
+          "seal": {
+            "algo": "Ed25519",
+            "signature": "pKHaqOWAoh13jfc5NhAimu68aDKvGOGQKdxjo-Ms78qcGJ7HwIX1b9MYpEhGgaHyQc-vgKHpmyAVI775hvtxDA",
+            "pubkey_ref": "T9t73qWE2x5F5sxh_bTQKOItRz-ffqyQymDYyz_QLRg"
+          }
+        },
+        "chain": {
+          "prev": "bafkrgqg3dvu73zgl3fyxz3ftemqww47b5b45le5uv2d3zjmyraiifv2aydsoi2cgd5k5z2ohfwvqrb5vx6hg5zymju4lf3fhwtvwi2vle6ln6",
+          "depth": 3,
+          "root": "bafkrgqa5zrsa7xisfx7a6qxbrhth5f4qiufkfyrx5pjtmnoijimrcvgxga7spv6ciewvvaoxqnxur3pgus73qy7cysczxmmghuwbz5eqfef2y"
+        },
+        "meta": {
+          "registered_by": "\"sovereign_name\": \"Kim Terje Rudschinat Grønli\",",
+          "spatial_vector": "",
+          "rule_vector": "",
+          "labels": []
+        }
+      },
+      "self_cid": "bafkrgqgzv3o7atzqtldve3muppkdmzkpx7gcfx4auhfkkth43ululnpynbljwz36ymzhqrv5khjpqpmugvrzk65rox25ouz3hsttnjfknrwfa"
+    },
+    {
+      "cvp": "2.0",
+      "namespace": "commons-vector-v1",
+      "dictionary": {
+        "name": "TRUST-ORDBOK-v2.0-IPFS.json",
+        "cid": "bafkreiah7zzhane2iwpijyx7qiuwajqbmaep3a4pnvuo5f4jcakm4ibnzi"
+      },
+      "name": "manifesto-new-everyday.car.json",
+      "instrument": {
+        "tri_vector": {
+          "genesis": {
+            "author_key": "T9t73qWE2x5F5sxh_bTQKOItRz-ffqyQymDYyz_QLRg",
+            "created_utc": "2026-11-30T01:32:41.371Z",
+            "intent": ""
+          },
+          "action": {
+            "type": "text",
+            "payload_cid": "bafybeib5kp7cqfis27nr47wiaqgerxi77snt6ok6jlqbrkbxfyyg35hsp4",
+            "payload_cid_mode": "external",
+            "payload_hash": "5e980e96c230b266194817a8967a56b145f0c1c508dd9dd3c4e949d6cfcd4bcec5351531e7f37f494d768a83ffad123932d5ca476cfe079420715b0d1496069b"
+          },
+          "seal": {
+            "algo": "Ed25519",
+            "signature": "pyrb7ZK5fglL6m_6_ZnKBhFFVFZva0z8EJ8NE2qWNOOdqdRef9T_dAEwv4ZxaUmowHttgwlg_LevCg6zZxP_AQ",
+            "pubkey_ref": "T9t73qWE2x5F5sxh_bTQKOItRz-ffqyQymDYyz_QLRg"
+          }
+        },
+        "chain": {
+          "prev": "bafkrgqgzv3o7atzqtldve3muppkdmzkpx7gcfx4auhfkkth43ululnpynbljwz36ymzhqrv5khjpqpmugvrzk65rox25ouz3hsttnjfknrwfa",
+          "depth": 4,
+          "root": "bafkrgqa5zrsa7xisfx7a6qxbrhth5f4qiufkfyrx5pjtmnoijimrcvgxga7spv6ciewvvaoxqnxur3pgus73qy7cysczxmmghuwbz5eqfef2y"
+        },
+        "meta": {
+          "registered_by": "Kim Terje R Gronli",
+          "spatial_vector": "01a22a0e",
+          "rule_vector": "7a26-7c65-bed6",
+          "labels": [
+            "manifesto"
+          ]
+        }
+      },
+      "self_cid": "bafkrgqfhuwet24gr5xyl4gzszeoodfsh3dcevfo7meizumoppc33yvhw6kxkp37r2jfceel73g36djruwhwhijihltr3qjkzxy5yfgtyme3nu"
+    }
+  ],
+  "integrity": {
+    "count": 5,
+    "root_verified": true,
+    "chain_verified": true
+  }
+}

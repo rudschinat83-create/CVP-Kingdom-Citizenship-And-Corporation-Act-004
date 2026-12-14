@@ -1,0 +1,40 @@
+{
+  "car": {
+    "version": "0.1",
+    "trust": "kybalion-sovereign-trust",
+    "registry": "C.A.R."
+  },
+  "id": {
+    "car": "00024",
+    "label": "The Manifesto of the New Everyday",
+    "name": "manifesto-new-everyday.car.json"
+  },
+  "content": {
+    "cid": bafybeib5kp7cqfis27nr47wiaqgerxi77snt6ok6jlqbrkbxfyyg35hsp4,
+    "gateway": https://yellow-managerial-leopon-627.mypinata.cloud/ipfs/bafybeib5kp7cqfis27nr47wiaqgerxi77snt6ok6jlqbrkbxfyyg35hsp4?pinataGatewayToken=aPRfmYgBiCRC9R_dnBQEuW87DpgfdB3TTK3xXspgWOh0YIFyI7MFbb9xS0SSn2gN,
+    "mime": "application/json"
+  },
+  "address": {
+    "spatial": "trust:kybalion:art:neweveryday",
+    "path": "/art/neweveryday/manifesto-new-everyday.car.json"
+  },
+  "rule": {
+    "dictionary": "TRUST-ORDBOK-v2.0-IPFS",
+    "scope": "art:true; new-everyday:true; community:true; public:true"
+  },
+  "number": {
+    "composite": "[SHA512(cid+spatial+rule)]"
+  },
+  "signature": {
+    "algorithm": "ed25519",
+    "signer": "Kim Terje Rudschinat Grønli",
+    "public_key": "[public_key]",
+    "value": "[signature_value]"
+  },
+  "provenance": {
+    "seq": 24,
+    "prev": "[composite_key_of_seq_23]",
+    "event": "NEW_EVERYDAY_MANIFESTO_ESTABLISHED",
+    "timestamp": "2026-11-24T12:00:00Z"
+  }
+}
